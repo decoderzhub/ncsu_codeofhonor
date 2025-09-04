@@ -1,0 +1,21 @@
+{
+  "name": "CodeOfHonor.ai",
+  "short_name": "CodeOfHonor",
+  "description": "AI-powered website solutions for veterans and military families",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "/images/site_logo_150px.png",
+      "sizes": "150x150",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/site_logo_300px.png",
+      "sizes": "300x300",
+      "type": "image/png"
+    }
+  ]
+}

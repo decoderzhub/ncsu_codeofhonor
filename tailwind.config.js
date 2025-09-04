@@ -1,0 +1,101 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#f0f5ff',
+          100: '#e0ebff',
+          200: '#c2d8ff',
+          300: '#9ebaff',
+          400: '#7996ff',
+          500: '#5d6eff',
+          600: '#4146f5',
+          700: '#383ad6',
+          800: '#2e33ac',
+          900: '#1c2088',
+          950: '#111453',
+        },
+        secondary: {
+          50: '#f5f7fa',
+          100: '#ebeef5',
+          200: '#d2daea',
+          300: '#aebbd5',
+          400: '#8596bc',
+          500: '#6578a4',
+          600: '#4f6088',
+          700: '#404c6f',
+          800: '#36405c',
+          900: '#1b2034',
+          950: '#13172a',
+        },
+        accent: {
+          50: '#fef2f2',
+          100: '#fde3e3',
+          200: '#fccccc',
+          300: '#f9a8a8',
+          400: '#f47a7a',
+          500: '#ea4d4d',
+          600: '#d32a2a',
+          700: '#b02121',
+          800: '#921f1f',
+          900: '#7a1f1f',
+          950: '#420d0d',
+        },
+        gold: {
+          50: '#fbf8eb',
+          100: '#f7efc7',
+          200: '#f1dc8c',
+          300: '#e9c651',
+          400: '#dfaf27',
+          500: '#cb951b',
+          600: '#a77215',
+          700: '#835514',
+          800: '#6c4417',
+          900: '#5d3a18',
+          950: '#351e08',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Montserrat', 'sans-serif'],
+      },
+      backgroundImage: {
+        'hero-pattern': "url('/src/assets/images/flag-bg.jpg')",
+        'parallax-stars': "url('/src/assets/images/stars-bg.jpg')",
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-in-out',
+        'slide-up': 'slideUp 0.6s ease-out',
+        'slide-down': 'slideDown 0.6s ease-out',
+        'slide-in-right': 'slideInRight 0.6s ease-out',
+        'slide-in-left': 'slideInLeft 0.6s ease-out',
+        'pulse-slow': 'pulse 4s infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        slideDown: {
+          '0%': { transform: 'translateY(-20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        slideInRight: {
+          '0%': { transform: 'translateX(20px)', opacity: '0' },
+          '100%': { transform: 'translateX(0)', opacity: '1' },
+        },
+        slideInLeft: {
+          '0%': { transform: 'translateX(-20px)', opacity: '0' },
+          '100%': { transform: 'translateX(0)', opacity: '1' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
